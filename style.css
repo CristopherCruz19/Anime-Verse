@@ -1,0 +1,316 @@
+/* === Estilo general === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #021426, #010a12 70%);
+  color: #e0e6ff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* === Encabezado === */
+header {
+  background: linear-gradient(90deg, #0a1b33, #122b4a);
+  color: #80bfff;
+  text-align: center;
+  padding: 25px 0;
+  border-bottom: 2px solid #1b65ff;
+  box-shadow: 0 0 15px rgba(27, 101, 255, 0.5);
+}
+
+header h1 {
+  font-size: 2.3rem;
+  text-shadow: 0 0 10px #1b65ff;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #a8c9ff;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #b3d1ff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.2s;
+}
+
+nav a:hover {
+  color: #4da6ff;
+  transform: scale(1.05);
+}
+
+.deshabilitado {
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+/* === Secciones === */
+section {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.oculto {
+  display: none;
+}
+
+/* === Bienvenida === */
+#inicio {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+#inicio h2 {
+  font-size: 2rem;
+  color: #66b3ff;
+  text-shadow: 0 0 10px #1b65ff;
+}
+
+#inicio p {
+  color: #a8c9ff;
+  margin: 10px auto 25px;
+  max-width: 600px;
+  line-height: 1.5;
+}
+
+#btnIrRegistro {
+  background: linear-gradient(90deg, #0040ff, #66b3ff);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 0 15px rgba(102, 179, 255, 0.6);
+}
+
+#btnIrRegistro:hover {
+  background: linear-gradient(90deg, #1a75ff, #99ccff);
+  transform: scale(1.05);
+}
+
+.imagen-bienvenida {
+  width: 100%;
+  height: 250px;
+  border: 2px dashed #4da6ff;
+  border-radius: 15px;
+  margin-top: 25px;
+  background: rgba(10, 27, 51, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #80bfff;
+  font-style: italic;
+}
+
+/* === Formularios === */
+form {
+  background: rgba(10, 27, 51, 0.5);
+  border: 1px solid #1b65ff;
+  border-radius: 12px;
+  padding: 25px;
+  width: 300px;
+  margin: 20px auto;
+  box-shadow: 0 0 15px rgba(27, 101, 255, 0.4);
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  color: #a8c9ff;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #4da6ff;
+  border-radius: 5px;
+  background: #0a1b33;
+  color: #cce0ff;
+}
+
+input:focus {
+  outline: none;
+  border-color: #1b65ff;
+  box-shadow: 0 0 10px #1b65ff;
+}
+
+button {
+  background: linear-gradient(90deg, #0040ff, #66b3ff);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #1a75ff, #99ccff);
+  transform: scale(1.05);
+}
+
+/* === Productos === */
+.productos-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  justify-items: center;
+  margin-top: 30px;
+}
+
+.producto {
+  background: rgba(10, 27, 51, 0.7);
+  border: 1px solid #1b65ff;
+  border-radius: 15px;
+  padding: 15px;
+  width: 220px;
+  box-shadow: 0 0 15px rgba(27, 101, 255, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(102, 179, 255, 0.5);
+}
+
+.producto img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid #4da6ff;
+}
+
+.producto h3 {
+  color: #66b3ff;
+  margin: 10px 0 5px;
+}
+
+.producto p {
+  color: #a8c9ff;
+  margin-bottom: 10px;
+}
+
+.agregar {
+  background: linear-gradient(90deg, #0066ff, #3399ff);
+  box-shadow: 0 0 10px rgba(51, 153, 255, 0.5);
+}
+
+.agregar:hover {
+  background: linear-gradient(90deg, #1a8cff, #66b3ff);
+}
+
+/* === Carrito === */
+#carrito ul {
+  list-style: none;
+  margin-top: 15px;
+}
+
+#carrito li {
+  margin: 5px 0;
+  color: #cce0ff;
+}
+
+#total {
+  font-weight: bold;
+  color: #4da6ff;
+  margin-top: 10px;
+}
+
+/* === Footer === */
+footer {
+  background: #0a1b33;
+  color: #99c2ff;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto;
+  border-top: 1px solid #1b65ff;
+  font-size: 0.9rem;
+}
+
+/* === Animaciones === */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#formPago {
+  background: rgba(10, 27, 51, 0.6);
+  border: 1px solid #1b65ff;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 25px auto;
+  width: 320px;
+  box-shadow: 0 0 15px rgba(27, 101, 255, 0.4);
+  text-align: left;
+}
+
+#formPago label {
+  color: #a8c9ff;
+  display: block;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+#formPago input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #4da6ff;
+  border-radius: 5px;
+  background: #0a1b33;
+  color: #cce0ff;
+}
+
+#btnPagar {
+  width: 100%;
+  background: linear-gradient(90deg, #0052cc, #3399ff);
+  color: white;
+  border: none;
+  padding: 10px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(51, 153, 255, 0.5);
+}
+
+#btnPagar:hover {
+  background: linear-gradient(90deg, #1a75ff, #66b3ff);
+  transform: scale(1.05);
+}
+
+#confirmacionPago {
+  background: rgba(10, 27, 51, 0.7);
+  border: 1px solid #1b65ff;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 30px auto;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(27, 101, 255, 0.5);
+  color: #b3d1ff;
+}
+
+#confirmacionPago h3 {
+  color: #66b3ff;
+  text-shadow: 0 0 10px #1b65ff;
+  margin-bottom: 10px;
+}

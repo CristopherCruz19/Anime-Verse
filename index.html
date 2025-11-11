@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeVerse Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🌸 AnimeVerse Store 🌸</h1>
+        <p>Donde cada otaku encuentra su tesoro.</p>
+        <nav>
+            <a href="#inicio" id="linkInicio">Inicio</a>
+            <a href="#registro" id="linkRegistro">Registro</a>
+            <a href="#productos" id="linkProductos" class="deshabilitado">Productos</a>
+            <a href="#carrito" id="linkCarrito" class="deshabilitado">Carrito</a>
+        </nav>
+    </header>
+
+    <!-- Pantalla de Bienvenida -->
+    <section id="inicio">
+        <h2>Bienvenido a AnimeVerse Store</h2>
+        <p>Tu tienda de confianza para productos de anime, figuras, ropa, accesorios y más. 🌸</p>
+        <button id="btnIrRegistro">Ir al Registro / Iniciar Sesión</button>
+        <div class="imagen-bienvenida">
+            <img src="img/images(1).JPG" alt="Bienvenida Kaiser" class="imagen-bienvenida">
+
+        </div>
+    </section>
+
+    <!-- Registro -->
+    <section id="registro" class="oculto">
+        <h2>Registro de Usuario</h2>
+        <form id="formRegistro">
+            <label>Usuario:</label>
+            <input type="text" id="regUsuario" required autocomplete="off"><br>
+
+            <label>Nombre:</label>
+            <input type="text" id="nombre" required><br>
+
+            <label>Correo electrónico:</label>
+            <input type="email" id="email" required><br>
+
+            <label>Contraseña:</label>
+            <input type="password" id="password" required><br>
+
+            <label>Confirmar contraseña:</label>
+            <input type="password" id="passwordConfirm" required><br>
+
+            <button type="submit">Registrarse</button>
+        </form>
+
+        <h3>Iniciar Sesión</h3>
+        <input type="text" id="loginUsuario" placeholder="Usuario" autocomplete="off">
+        <input type="password" id="loginPassword" placeholder="Contraseña">
+        <button id="btnLogin">Entrar</button>
+    </section>
+
+    <!-- Productos -->
+    <section id="productos" class="oculto">
+        <h2>Catálogo de Productos Anime</h2>
+        <div class="productos-container">
+            <div class="producto">
+                <img src="https://m.media-amazon.com/images/I/71kY4IuzbOL._AC_SL1500_.jpg" alt="Figura Goku">
+                <h3>Figura Goku</h3>
+                <p>$25.00</p>
+                <button class="agregar">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="https://m.media-amazon.com/images/I/61hM2lP2+1L._AC_SL1500_.jpg" alt="Camiseta Naruto">
+                <h3>Camiseta Naruto</h3>
+                <p>$18.00</p>
+                <button class="agregar">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="https://m.media-amazon.com/images/I/71EHRz5K+2L._AC_SL1500_.jpg" alt="Taza One Piece">
+                <h3>Taza One Piece</h3>
+                <p>$10.00</p>
+                <button class="agregar">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="https://m.media-amazon.com/images/I/61Xn3mRtb2L._AC_SL1500_.jpg" alt="Llavero Demon Slayer">
+                <h3>Llavero Demon Slayer</h3>
+                <p>$8.00</p>
+                <button class="agregar">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="https://m.media-amazon.com/images/I/71S6VHgEItL._AC_SL1500_.jpg" alt="Póster Attack on Titan">
+                <h3>Póster Attack on Titan</h3>
+                <p>$12.00</p>
+                <button class="agregar">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="https://m.media-amazon.com/images/I/71IkkmSlx6L._AC_SL1500_.jpg" alt="Sudadera Jujutsu Kaisen">
+                <h3>Sudadera Jujutsu Kaisen</h3>
+                <p>$30.00</p>
+                <button class="agregar">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="https://m.media-amazon.com/images/I/81Mf0FBoK+L._AC_SL1500_.jpg" alt="Figura Levi Ackerman">
+                <h3>Figura Levi Ackerman</h3>
+                <p>$28.00</p>
+                <button class="agregar">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="https://m.media-amazon.com/images/I/81znFvRrTFL._AC_SL1500_.jpg" alt="Gorra Tokyo Revengers">
+                <h3>Gorra Tokyo Revengers</h3>
+                <p>$15.00</p>
+                <button class="agregar">Agregar al carrito</button>
+            </div>
+        </div>
+        <button id="btnFinalizar">Finalizar Compra</button>
+    </section>
+
+    <!-- Carrito -->
+<section id="carrito" class="oculto">
+    <h2>🛒 Tu Carrito</h2>
+    <div id="resumen"></div>
+    <p id="total"></p>
+
+    <button id="btnVolverProductos">Volver a Productos</button>
+    <button id="btnVaciar">Vaciar Carrito</button>
+    <button id="btnSalir">Cerrar Sesión</button>
+
+    <hr style="margin:25px 0; border:1px solid #1b65ff;">
+
+    <h3>💳 Pago con Tarjeta</h3>
+    <form id="formPago">
+        <label>Nombre en la tarjeta:</label>
+        <input type="text" id="nombreTarjeta" required placeholder="Ej: Rin Kaiser"><br>
+
+        <label>Número de tarjeta:</label>
+        <input type="text" id="numeroTarjeta" maxlength="16" required placeholder="1111222233334444"><br>
+
+        <label>Fecha de expiración:</label>
+        <input type="text" id="expiracion" maxlength="5" required placeholder="MM/AA"><br>
+
+        <label>CVV:</label>
+        <input type="password" id="cvv" maxlength="3" required placeholder="123"><br>
+
+        <button type="submit" id="btnPagar">Pagar</button>
+    </form>
+
+    <div id="confirmacionPago" class="oculto">
+        <h3>✅ Pago Exitoso</h3>
+        <p>Gracias por tu compra en <strong>AnimeVerse Store</strong> 💙</p>
+        <p>Tu pedido llegará pronto. 🌸</p>
+    </div>
+</section>
+
+
+
+    <footer>
+        <p>© 2025 AnimeVerse Store | Creado por Alumno</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
